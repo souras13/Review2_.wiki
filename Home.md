@@ -5,5 +5,10 @@
 Problem definition:  To meet the need of various music lovers there is a need for robot which can play musical instruments to entertain audience. Design the robot musician in such a way that it should play high quality of music, support to all types of Operating system (iOS and Android), user friendly and portable. The dimensions of the robot should be 8 X 4 X 6 inches. It robot should play Piano. The minimum weight of the robot should be 3 Kg and should not cost more than Rs.5000.It should play using 3 fingers .The robot should be Remote controlled. There should be movement of arms and fingers of the robot horizontally and vertically respectively. The robot should change the musical tune automatically after completion. It should provide an option to shuffle the musical tunes in the given playlist. It should provide an option to repeat musical tune. 
 
 # Task 2.2: List the inputs, outputs of the system and represent black box model.
+![](https://user-images.githubusercontent.com/47130794/52963482-e41a1800-33c5-11e9-992e-b313938ce4a7.PNG)
+
+
+#Black Box
+ 
 
 

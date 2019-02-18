@@ -21,6 +21,11 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 
 # Draw the function tree.
 
+![](https://user-images.githubusercontent.com/47130794/52964651-d619c680-33c8-11e9-987b-257586942998.PNG)
+
+# 2.3.2. Write the glass box representation of the system in terms of functional blocks .
+
+
  
 
 

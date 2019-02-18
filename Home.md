@@ -6,10 +6,13 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 
 # Task 2.2: List the inputs, outputs of the system and represent black box model.
 
+![](https://user-images.githubusercontent.com/47130794/52964031-56d7c300-33c7-11e9-9089-9ad57059dddd.PNG)
+
 
 
 
 # Black Box
+
  
 
 

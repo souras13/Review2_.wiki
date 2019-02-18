@@ -17,6 +17,7 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 
 # Task 2.3: List the functions of the system.
 
+![](https://user-images.githubusercontent.com/47130794/52964509-77544d00-33c8-11e9-8555-a76fe2c7252c.PNG)
  
 
 

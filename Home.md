@@ -13,6 +13,8 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 
 # Black Box
 
+![](https://user-images.githubusercontent.com/47130794/52964222-cfd71a80-33c7-11e9-911f-88824ca77c30.PNG)
+
  
 
 

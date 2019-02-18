@@ -30,6 +30,8 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 
  # Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving functions.
 
+![](https://user-images.githubusercontent.com/47130794/52964960-aa4b1080-33c9-11e9-8fc2-7d9fcb56d2e2.PNG)
+
 
 
 

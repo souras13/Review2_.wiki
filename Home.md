@@ -30,6 +30,7 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 ## Conceptual Design 1:
 
 
+![]((https://user-images.githubusercontent.com/47130794/53007538-74f00280-345d-11e9-892f-01686be15f8b.jpg))
 
 
 

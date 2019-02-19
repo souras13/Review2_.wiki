@@ -23,8 +23,7 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 ![](https://user-images.githubusercontent.com/47130794/53004400-20498900-3457-11e9-9f3c-cc1361968e9b.PNG)
 
 # 2.3.2. Write the glass box representation of the system in terms of functional blocks .
-
-![](https://user-images.githubusercontent.com/47130794/53004403-20e21f80-3457-11e9-9fc8-24734a867d14.PNG)
+![](https://user-images.githubusercontent.com/47130794/53008202-e2506300-345e-11e9-8dbf-e883543f2ef0.PNG)
  # Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving functions.
 ![](https://user-images.githubusercontent.com/47130794/53004406-22134c80-3457-11e9-9968-b699da677799.PNG)
 ## Conceptual Design 1:

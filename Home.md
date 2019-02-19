@@ -29,6 +29,7 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 
 
  # Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving functions.
+![](https://user-images.githubusercontent.com/47130794/52986979-76023f00-341f-11e9-81b0-a4bc0482815c.PNG)
 
 ## Conceptual Design 1:
 

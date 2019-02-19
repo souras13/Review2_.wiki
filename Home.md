@@ -13,7 +13,7 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 
 # Black Box
 
-![](https://user-images.githubusercontent.com/47130794/52964222-cfd71a80-33c7-11e9-911f-88824ca77c30.PNG)
+![](https://user-images.githubusercontent.com/47130794/52990962-8242c800-3430-11e9-9ca7-d478446f9c95.PNG)
 
 # Task 2.3: List the functions of the system.
 

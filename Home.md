@@ -29,18 +29,11 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 ## Conceptual Design 1:
 ![](https://user-images.githubusercontent.com/47130794/53107387-efeb1300-355a-11e9-9270-0ff0ed93702e.PNG)
 
-![](https://user-images.githubusercontent.com/47130794/53007538-74f00280-345d-11e9-892f-01686be15f8b.jpg)
-
-
-
 ## Conceptual Design 2:
 ![](https://user-images.githubusercontent.com/47130794/52969518-a5408e00-33d6-11e9-986d-a065b7aee93b.jpg)
 
-
-
 ## Conceptual Design 3:
 ![](https://user-images.githubusercontent.com/47130794/52969539-b38eaa00-33d6-11e9-9192-04aad066eff7.jpg)
-
 
 ## Conceptual Design 4:
 ![](https://user-images.githubusercontent.com/47130794/52969552-c73a1080-33d6-11e9-82b5-b5d3defd89c3.jpg)

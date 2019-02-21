@@ -30,7 +30,7 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 |---------|------|------|------|-----|
 |controlling the bot|Bluetooth|NFC|Wi-Fi|Lan-Cable|
 |Motion of finger|Stepper motor|Servo motor|Slip ring induction motor|Shunt motor|
-|Motion of arm|DC motor|Stepper motor|PMDC motor Shunt motor||
+|Motion of arm|DC motor|Stepper motor|PMDC motor|Shunt motor||
 |shuffling the music|Bluetooth|C-Programming|Wi-Fi|NFC|
 |Repeating the music|Bluetooth|C-Programming|Wi-Fi|NFC|
 |On/Off|Manually|Bluetooth|Wi-Fi|NFC|

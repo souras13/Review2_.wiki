@@ -24,8 +24,18 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 
 # 2.3.2. Write the glass box representation of the system in terms of functional blocks .
 ![](https://user-images.githubusercontent.com/47130794/53008202-e2506300-345e-11e9-8dbf-e883543f2ef0.PNG)
+
  # Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving functions.
-![](https://user-images.githubusercontent.com/47130794/53004406-22134c80-3457-11e9-9968-b699da677799.PNG)
+|Function|Mean 1|Mean 2|Mean 3|
+|---------|------|------|------|
+|controlling the bot|Bluetooth|NFC|Wi-Fi|
+|Motion of finger|Stepper motor|Servo motor|-|
+|Motion of arm|DC motor|Stepper motor|-|
+|shuffling the music|Mobile app|Coding through PC|-|
+|Repeating the music|Mobile app|Coding through PC|-|
+|On/Off|Manually|Mobile app|-|
+|Play/Pause|Mobile app|Coding through PC|-|
+
 ## Conceptual Design 1:
 ![](https://user-images.githubusercontent.com/47130794/53107387-efeb1300-355a-11e9-9270-0ff0ed93702e.PNG)
 

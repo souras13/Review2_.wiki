@@ -31,10 +31,10 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 |controlling the bot|Bluetooth|NFC|Wi-Fi|Lan-Cable|
 |Motion of finger|Stepper motor|Servo motor|Slip ring induction motor|Shunt motor|
 |Motion of arm|DC motor|Stepper motor|PMDC motor|Shunt motor||
-|shuffling the music|Bluetooth|C-Programming|Wi-Fi|NFC|
-|Repeating the music|Bluetooth|C-Programming|Wi-Fi|NFC|
+|shuffling the music|Bluetooth|Coding|Wi-Fi|NFC|
+|Repeating the music|Bluetooth|Coding|Wi-Fi|NFC|
 |On/Off|Manually|Bluetooth|Wi-Fi|NFC|
-|Play/Pause|Bluetooth|C-Programming|Wi-Fi|NFC|
+|Play/Pause|Bluetooth|Coding|Wi-Fi|NFC|
 
 ## Conceptual Design 1:
 ![](https://user-images.githubusercontent.com/47130794/53107387-efeb1300-355a-11e9-9270-0ff0ed93702e.PNG)

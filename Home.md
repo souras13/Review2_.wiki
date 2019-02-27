@@ -40,7 +40,7 @@ Problem definition:  To meet the need of various music lovers there is a need fo
 ![](https://user-images.githubusercontent.com/47130794/53107387-efeb1300-355a-11e9-9270-0ff0ed93702e.PNG)
 
 ## Conceptual Design 2:
-![](https://user-images.githubusercontent.com/47130794/52969518-a5408e00-33d6-11e9-986d-a065b7aee93b.jpg)
+![](https://user-images.githubusercontent.com/47130794/53476927-69d23f00-3a28-11e9-993d-1f6996a403f2.PNG)
 
 ## Conceptual Design 3:
 ![](https://user-images.githubusercontent.com/47130794/52969539-b38eaa00-33d6-11e9-9192-04aad066eff7.jpg)

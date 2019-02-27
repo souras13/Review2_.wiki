@@ -28,7 +28,7 @@ Problem definition:  To meet the need of various music lovers there is a need fo
  # Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving functions.
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|-----|
-|controlling the bot|Bluetooth|NFC|Wi-Fi|Lan-Cable|
+|Controlling the bot|Bluetooth|NFC|Wi-Fi|Lan-Cable|
 |Motion of finger|Stepper motor|Servo motor|Slip ring induction motor|Shunt motor|
 |Motion of arm|DC motor|Stepper motor|PMDC motor|Shunt motor||
 |shuffling the music|Bluetooth|Coding|Wi-Fi|NFC|
